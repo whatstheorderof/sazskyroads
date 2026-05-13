@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SAZ's Skyroads</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <canvas id="game" aria-label="SAZ's Skyroads game canvas"></canvas>
+
+      <section id="splash" class="splash">
+        <img src="assets/saz-skyroads-cover.png" alt="SAZ's Skyroads pixel art cover">
+        <button id="enterSplash" class="primary splash-start">Start</button>
+      </section>
+
+      <section id="hud" class="hud" aria-live="polite">
+        <div class="brand">
+          <span class="brand-mark">SAZ</span>
+          <span class="brand-title">Skyroads</span>
+        </div>
+        <div class="meters">
+          <div class="meter">
+            <span>Fuel</span>
+            <i><b id="fuelBar"></b></i>
+          </div>
+          <div class="meter">
+            <span>Oxygen</span>
+            <i><b id="oxygenBar"></b></i>
+          </div>
+          <div class="meter compact">
+            <span>Speed</span>
+            <strong id="speedText">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="menu hidden">
+        <div class="menu-copy">
+          <p class="kicker">SAZ's</p>
+          <h1>Skyroads</h1>
+          <p id="levelName">Circle I: Limbo</p>
+          <p id="levelTheme" class="level-theme">Unbaptized souls and virtuous pagans at the silent gate.</p>
+        </div>
+        <div class="menu-actions">
+          <button id="prevLevel" class="icon-button" title="Previous level" aria-label="Previous level">‹</button>
+          <button id="startGame" class="primary">Launch</button>
+          <button id="nextLevel" class="icon-button" title="Next level" aria-label="Next level">›</button>
+        </div>
+      </section>
+
+      <section id="message" class="message hidden">
+        <h2 id="messageTitle">Run Complete</h2>
+        <p id="messageBody">Nice flight.</p>
+        <div class="menu-actions">
+          <button id="retryGame" class="primary">Retry</button>
+          <button id="backToMenu">Levels</button>
+        </div>
+      </section>
+
+      <nav class="touch-controls" aria-label="Touch controls">
+        <button id="leftTouch" title="Move left" aria-label="Move left">←</button>
+        <button id="jumpTouch" title="Jump" aria-label="Jump">▲</button>
+        <button id="rightTouch" title="Move right" aria-label="Move right">→</button>
+      </nav>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>

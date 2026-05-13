@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.git/
+.vercel/
+
+# Do not deploy the original DOS freeware package.
+*.DAT
+*.EXE
+*.LZS
+*.REC
+*.SND
+readme.txt

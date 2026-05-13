@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.vercel/
+
+# Original DOS freeware package kept locally, not published with the browser remake.
+*.DAT
+*.EXE
+*.LZS
+*.REC
+*.SND
+readme.txt
